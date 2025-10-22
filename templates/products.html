@@ -1,0 +1,20 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Products</title>
+</head>
+<body>
+<h2>Products</h2>
+<ul>
+  {% for product in products %}
+    <li>{{ product.name }} - ₹{{ product.price }} - Stock: {{ product.stock }} - Category: {{ product.category.name }}</li>
+  {% endfor %}
+</ul>
+<a href="/products/add">Add Product</a>
+<br>
+<a href="/categories">View Categories</a>
+<br><a href="/categories/add">Add Category</a>
+</body>
+</html> 

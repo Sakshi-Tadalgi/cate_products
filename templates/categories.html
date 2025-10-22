@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Categories</title>
+</head>
+<body>
+<h2>Categories</h2>
+<ul>
+  {% for category in categories %}
+    <li>{{ category.name }} - {{ category.description }}</li>
+  {% endfor %}
+</ul>
+<a href="/categories/add">Add Category</a>
+
+</body>
+</html>
+<br><a href="/products">View Products</a>   
